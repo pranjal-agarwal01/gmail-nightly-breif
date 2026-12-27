@@ -32,7 +32,7 @@ You need a Claude account and a Gmail account. There's no code to write and no A
 **In Claude Code**
 
 ```
-/plugin marketplace add YOUR-USERNAME/gmail-nightly-brief
+/plugin marketplace add pranjal-agarwal01/gmail-nightly-breif
 /plugin install nightly-brief@gmail-nightly-brief
 ```
 

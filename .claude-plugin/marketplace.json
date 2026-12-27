@@ -1,0 +1,12 @@
+{
+  "name": "gmail-nightly-brief",
+  "description": "Installs nightly-brief, a skill that emails you what's coming up in your Gmail each evening.",
+  "owner": { "name": "gmail-nightly-brief" },
+  "plugins": [
+    {
+      "name": "nightly-brief",
+      "source": "./",
+      "description": "A nightly email brief of what's coming up in your Gmail, ranked by what matters to you."
+    }
+  ]
+}

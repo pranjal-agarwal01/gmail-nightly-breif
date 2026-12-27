@@ -1,0 +1,7 @@
+{
+  "name": "nightly-brief",
+  "version": "1.0.0",
+  "description": "A nightly email brief of what's coming up in your Gmail, ranked by what matters to you.",
+  "license": "MIT",
+  "keywords": ["gmail", "email", "daily-brief", "schedule", "productivity"]
+}
