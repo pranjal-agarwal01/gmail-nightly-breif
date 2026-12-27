@@ -1,0 +1,13 @@
+# Personal files that should never be published
+my-schedule.md
+*.eml
+*.mbox
+*.ics
+.env
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
